@@ -1,3 +1,5 @@
 <title>G-Major</title>
 <h1>G-Major Converter</h1>
-<input type="file" id="myFile" name="filename">
+<input type="file" accept="video/*">
+<br><br>
+<video id="vid" controls autoplay width="480"></video>
